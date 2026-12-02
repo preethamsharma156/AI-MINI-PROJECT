@@ -4,7 +4,7 @@ import numpy as np
 import random
 import string
 from sklearn.feature_extraction.text import TfidfVectorizer
-from sklearn.esemble import RandomForestClassifier
+from sklearn.ensemble import RandomForestClassifier
 from scipy.sparse import hstack,csr_matrix
 
 #Page configuration
