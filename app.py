@@ -10,6 +10,9 @@ from scipy.sparse import hstack,csr_matrix
 #Page configuration
 st.set_page_config(page_title="AI Password Strength Checker",page_icon="🛡️",layout="centered")
 
+#Custom Character Tokenizer for AI Pattern Detection
+def char_tokenizer(password):return[c for c in password]
+
 #Generate synthetic training data
 @st.cache_resource
 def train_model():
