@@ -1,3 +1,16 @@
+import streamlit as st
+import pandas as pd
+import numpy as np
+import random
+import string
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.esemble import RandomForestClassifier
+from scipy.sparse import hstack,csr_matrix
+
+#Page configuration
+st.set_page_config(page_title="AI Password Strength Checker",page_icon="🛡️",layout="centered")
+
+#Generate synthetic training data
 @st.cache_resource
 def train_model():
 
